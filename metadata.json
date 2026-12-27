@@ -1,0 +1,6 @@
+{
+  "name": "Cenizas de Prometeo y Sangre",
+  "description": "Juego 3D de terror gótico cooperativo online y en solitario inspirado en Drácula de Bram Stoker y Frankenstein de Mary Shelley, con motor de música personalizable y documento completo de diseño y arquitectura.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

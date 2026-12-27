@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  --font-display: 'Cinzel', Georgia, serif;
+  --font-body: 'Lora', Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #090a0d;
+  color: #e6dfd5;
+  font-family: var(--font-body);
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars for epistolary modals and GDD reader */
+.gothic-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.gothic-scroll::-webkit-scrollbar-track {
+  background: rgba(15, 17, 22, 0.8);
+}
+.gothic-scroll::-webkit-scrollbar-thumb {
+  background: rgba(176, 141, 87, 0.35);
+  border-radius: 3px;
+}
+.gothic-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(176, 141, 87, 0.6);
+}
